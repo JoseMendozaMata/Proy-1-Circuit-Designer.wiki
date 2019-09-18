@@ -1,5 +1,5 @@
 # Método para obtener el dato de salida del circuito
-![](https://github.com/JoseMendozaMata/Proy-1-Circuit-Designer/blob/master/Proy-1/src/Images/PorGen.PNG)
+![](https://github.com/JoseMendozaMata/Proy-1-Circuit-Designer/blob/master/Proy-1/src/Documents/PorGen.PNG)
 
 Algoritmo recursivo para obtener los datos de salida de cada compuerta, hasta obtener el dato final del circuito, este consiste en:
 1. Obtener la lista inicial de compuertas de entrada del circuito (primera colección), este paso se hace una vez.
