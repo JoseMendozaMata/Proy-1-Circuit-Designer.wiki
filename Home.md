@@ -1,1 +1,1 @@
-Welcome to the Proy-1-Circuit-Designer wiki!
+En esta wiki encontrará información relacionada con el primer proyecto de Algoritmos y Estructuras de Datos I, este proyecto se llama Circuit Designer el cual es un pograma para desarrollar circuitlos lógicos básicos por medio de una interfaz.
